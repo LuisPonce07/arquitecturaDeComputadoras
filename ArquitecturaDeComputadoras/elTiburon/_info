@@ -1,0 +1,35 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+v_and
+!s110 1755740313
+!i10b 1
+!s100 B@LT`fnTcc8_;H4c5U_8e1
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+INbgQYEmh04O3KSkmJ8z;00
+VDg1SIo80bB@j0V0VzS_@n1
+dC:/ArquitecturaDeComputadoras
+w1755740305
+8C:/ArquitecturaDeComputadoras/eltibu.v
+FC:/ArquitecturaDeComputadoras/eltibu.v
+!i122 0
+L0 1 4
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1755740313.000000
+!s107 C:/ArquitecturaDeComputadoras/eltibu.v|
+!s90 -reportprogress|300|-work|elTiburon|-stats=none|C:/ArquitecturaDeComputadoras/eltibu.v|
+!i113 1
+o-work elTiburon
+tCvgOpt 0
+n@_and
